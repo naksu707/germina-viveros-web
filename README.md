@@ -3,10 +3,10 @@
 # Germina
 ### Software de gestión para viveros: donaciones, inventario y seguimiento a beneficiarios
 
-<p>
-<img src="https://img.shields.io/badge/Estado-En%20planeación-8BC34A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Idioma-Español-2E7D32?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hecho%20para-Colombia-FCD116?style=for-the-badge" />
+<p align="center">
+<img src="https://img.shields.io/badge/Estado-En%20planeación-F9B7D6?style=for-the-badge&labelColor=B8A4E3" />
+<img src="https://img.shields.io/badge/Idioma-Español-A8DDF0?style=for-the-badge&labelColor=B8A4E3" />
+<img src="https://img.shields.io/badge/Hecho%20para-Colombia-FBE3A9?style=for-the-badge&labelColor=B8A4E3" />
 </p>
 
 </div>
